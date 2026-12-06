@@ -3,7 +3,7 @@ name: Deploy engineering portfolio package
 on:
   push:
     paths:
-      - "Amkua-David-Portfolio-Arduino-Learning-Updated-Dec-2026.zip"
+      - "engineering-portfolio-v1-public.zip"
   workflow_dispatch:
 
 permissions:
@@ -25,11 +25,22 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Validate the public portfolio archive
+        run: |
+          test -f "engineering-portfolio-v1-public.zip"
+          unzip -Z1 "engineering-portfolio-v1-public.zip" > "$RUNNER_TEMP/archive-files.txt"
+          grep -qx "engineering-portfolio-v1/index.html" "$RUNNER_TEMP/archive-files.txt"
+          if grep -Eq '(^|/)admin\.html$' "$RUNNER_TEMP/archive-files.txt"; then
+            echo "Refusing to publish: admin.html must not be in the public archive."
+            exit 1
+          fi
+
       - name: Extract the finished portfolio
         run: |
           mkdir -p _site
-          unzip -q "Amkua-David-Portfolio-Arduino-Learning-Updated-Dec-2026.zip" -d "$RUNNER_TEMP/portfolio"
+          unzip -q "engineering-portfolio-v1-public.zip" -d "$RUNNER_TEMP/portfolio"
           cp -a "$RUNNER_TEMP/portfolio/engineering-portfolio-v1/." _site/
+          touch _site/.nojekyll
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
