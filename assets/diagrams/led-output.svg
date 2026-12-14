@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 425" role="img" aria-label="Reference schematic for a beginner Arduino circuit">
+ <rect width="960" height="425" rx="22" fill="#f7fbfa"/>
+ <defs><style>.wire{fill:none;stroke:#15616d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#45636c;stroke-width:2}.label{font:600 23px 'DejaVu Sans',sans-serif;fill:#193744}.small{font:16px 'DejaVu Sans',sans-serif;fill:#557178}.accent{fill:#087b83}.box{fill:#ecf5f3;stroke:#2c7d83;stroke-width:2}</style></defs>
+ <text x="40" y="43" class="label">REFERENCE SCHEMATIC</text><text x="40" y="72" class="small">Conceptual electrical connections — follow pin labels on the real board.</text>
+ 
+ <rect x="42" y="140" width="170" height="120" rx="16" class="box"/><text x="127" y="186" text-anchor="middle" class="label">Uno R3</text><text x="127" y="218" text-anchor="middle" class="small">D8 OUTPUT</text>
+ <path d="M212 200H300" class="wire"/><path d="M300 200l14 -18 23 36 23 -36 23 36 14 -18" class="wire"/><path d="M397 200H488" class="wire"/>
+ <text x="350" y="156" text-anchor="middle" class="label">220 Ω</text>
+ <path d="M488 166V234 L530 200Z" fill="#ffb8ac" stroke="#d34343" stroke-width="4"/><path d="M535 165V235" stroke="#d34343" stroke-width="5"/>
+ <path d="M535 200H763" class="wire"/><path d="M763 200V246" class="wire"/><path d="M735 246H791 M742 257H784 M750 268H777" class="thin"/>
+ <path d="M508 153l21 -23 m-10 4l13 -3 -2 13 M528 161l20 -23 m-10 4l13 -3 -2 13" stroke="#d34343" stroke-width="2" fill="none"/>
+ <text x="513" y="279" text-anchor="middle" class="label">LED</text><text x="764" y="297" text-anchor="middle" class="label">GND</text>
+ <text x="42" y="364" class="small">The resistor is always in series with the LED. The anode faces the resistor.</text>
+</svg>

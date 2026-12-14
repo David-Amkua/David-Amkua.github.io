@@ -1,0 +1,6 @@
+Test case,Expected behavior (reference code),Actual result,Measurement / units,Recorded on,Notes
+Button released,LED remains OFF,Not independently verified,Not recorded,,To measure on real circuit
+Button held + potentiometer low,LED blinks near 100 ms ON/100 ms OFF,Not independently verified,Not recorded,,To measure on real circuit
+Button held + potentiometer midpoint,LED blinks near 550 ms ON/550 ms OFF,Not independently verified,Not recorded,,To measure on real circuit
+Button held + potentiometer high,LED blinks near 1000 ms ON/1000 ms OFF,Not independently verified,Not recorded,,To measure on real circuit
+Release during current blink,LED stops after current blocking blink completes,Not independently verified,Not recorded,,To measure on real circuit

@@ -1,1 +1,111 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects | Amkua David M</title><link rel="stylesheet" href="style.css"><style>.project-head{padding:90px 9vw 55px;background:#e3ebe6}.project-head h1{font:700 clamp(48px,6vw,76px) var(--display);letter-spacing:-.06em;margin:20px 0}.project-list{padding:50px 9vw 100px;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:#fff;border:1px solid #d8dfdc;padding:28px;min-height:270px;display:flex;flex-direction:column}.project .num{font:11px var(--mono);color:#148f83}.project h2{font:600 25px var(--display);letter-spacing:-.03em;margin:25px 0 10px}.project p{font-size:13px;color:#66777b}.project .tags{margin-top:auto;padding-top:20px;font:9px var(--mono);color:#148f83;letter-spacing:.7px}.project a{color:#148f83;text-decoration:none;font-size:12px;font-weight:700;margin-top:16px}@media(max-width:650px){.project-list{grid-template-columns:1fr;padding:30px 7vw 70px}.project-head{padding:65px 7vw}}</style></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">AM</span><span>AMKUA DAVID M<small>ENGINEERING PORTFOLIO</small></span></a><nav><a href="index.html">Home</a><a class="active" href="projects.html">Projects</a><a href="index.html#education">Education</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav><a class="nav-button" href="index.html">← Home</a></header><main><section class="project-head"><p class="eyebrow">PROJECT ARCHIVE / 2026</p><h1>Learning by<br><em>making things work.</em></h1><p>Experiments, code and practical builds. Each entry distinguishes completed work from learning exercises and future plans.</p></section><section class="project-list"><article class="project"><span class="num">01 / FEATURED BUILD</span><h2>Integrated button, potentiometer & LED system</h2><p>A small Arduino prototype combining a digital push-button input, analog potentiometer reading and LED output. The build brings together the input–process–output pattern and documents the move from individual exercises to one integrated circuit.</p><div class="tags">ARDUINO · DIGITAL INPUT · ANALOG INPUT · PWM</div></article><article class="project"><span class="num">02 / LEARNING JOURNEY</span><h2>Learning Arduino C++ — Lessons 1–8</h2><p>A structured beginner journey through variables, conditions, loops, functions, arrays and basic input/output logic. The aim is to understand the language behind the board rather than only copy sketches.</p><div class="tags">C++ · VARIABLES · LOOPS · FUNCTIONS · ARRAYS</div></article><article class="project"><span class="num">03 / EXPERIMENT</span><h2>LED timing and output control</h2><p>Early output experiments using an external LED, timing intervals and repeated blink patterns. These exercises introduced digital output and the relationship between code execution and physical behaviour.</p><div class="tags">DIGITAL OUTPUT · TIMING · BREADBOARD</div></article><article class="project"><span class="num">04 / EXPERIMENT</span><h2>Potentiometer reading & PWM dimming</h2><p>Reading a variable analog input and mapping its range to a PWM output to control LED brightness. This exercise connected sensor-style input to an observable output.</p><div class="tags">ANALOGREAD · MAP · PWM</div></article><article class="project"><span class="num">05 / EXPERIMENT</span><h2>Push-button input</h2><p>Exploring digital input with a push-button and INPUT_PULLUP logic, including how a changing input state can control program behaviour.</p><div class="tags">DIGITAL INPUT · INPUT_PULLUP · IF/ELSE</div></article><article class="project"><span class="num">06 / FUTURE DIRECTION</span><h2>Mechatronics & control systems</h2><p>Planned progression toward sensor integration, actuator control, feedback and mechanical design. This is a learning target, not a completed project.</p><div class="tags">PLANNED · EMBEDDED SYSTEMS · CONTROL</div></article></section></main><footer><span>© 2026 AMKUA DAVID M</span><span>PROJECTS · EXPERIMENTS · LEARNING</span><a href="index.html">HOME ↑</a></footer></body></html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#292c2e" name="theme-color"/>
+<meta content="Arduino C++ learning journey across eight lessons and an integrated button-potentiometer-LED prototype, plus three earlier hands-on experiments." name="description"/>
+<title>Engineering Projects — Amkua David M</title>
+<link rel="canonical" href="https://david-amkua.github.io/projects.html"/>
+<meta property="og:url" content="https://david-amkua.github.io/projects.html"/>
+<meta content="website" property="og:type"/>
+<meta content="Amkua David M — Engineering Portfolio" property="og:site_name"/>
+<meta content="Learning Lab &amp; Engineering Projects | Amkua David M" property="og:title"/>
+<meta content="Arduino C++ learning journey and integrated hardware prototype, with original photos and video." property="og:description"/>
+<meta content="https://david-amkua.github.io/assets/images/social-preview.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="assets/css/learning.css" rel="stylesheet"/>
+<script defer="" src="assets/js/projects-data.js"></script>
+<script defer="" src="assets/js/site.js"></script>
+</head>
+<body class="projects-index-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+<div class="container nav-wrap">
+<a aria-label="Amkua David M, home" class="brand" href="index.html#home">
+<span class="brand-copy"><strong>AMKUA DAVID M</strong><small>ENGINEERING PORTFOLIO</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation" class="nav-toggle" type="button"><span></span><span></span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a class="nav-link" href="index.html#home">Home</a>
+<a aria-current="page" class="nav-link active" href="projects.html">Projects</a>
+<a class="nav-link" href="index.html#education">Education</a>
+<a class="nav-link" href="index.html#skills">Skills</a>
+<a class="nav-link" href="index.html#journey">Journey</a>
+<a class="nav-link" href="index.html#about">About</a>
+<a class="nav-cta" href="cv.html">CV <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+</header>
+<main class="projects-page-main" id="main">
+<section class="projects-page-hero">
+<div class="container projects-page-hero-inner">
+<p class="section-kicker section-kicker-light">ENGINEERING PORTFOLIO / PRACTICE &amp; PROJECTS</p>
+<h1>Projects &amp; <em>case studies.</em></h1>
+<p>A record of what I have actually built and learned, with my own photographs, demonstration videos and the problems I solved along the way.</p>
+<div aria-label="Portfolio principles" class="projects-stats"><span><b>01</b> Define the problem</span><span><b>02</b> Show the method</span><span><b>03</b> Verify the result</span></div>
+</div>
+</section>
+<section class="section section-projects projects-page-list" id="projects-page">
+<div class="container">
+<div class="section-heading heading-row">
+<div><p class="section-kicker">THE PROJECT ARCHIVE</p><h2>Learn. Build. <span>Verify.</span></h2><p class="section-subtitle">Explore completed hands-on learning exercises now, with major engineering projects added when they are actually designed and tested.</p></div>
+</div>
+<div aria-label="Project collections" class="project-track-switch" role="tablist">
+<button aria-controls="panel-learning" aria-selected="true" class="project-track-tab" data-track="learning" id="tab-learning" role="tab" tabindex="0" type="button">
+<span class="track-tab-number">01</span><span><strong>Learning Lab</strong><small>My first electronics experiments · Photos &amp; demonstrations</small></span><span aria-hidden="true" class="track-tab-arrow">↗</span>
+</button>
+<button aria-controls="panel-engineering" aria-selected="false" class="project-track-tab" data-track="engineering" id="tab-engineering" role="tab" tabindex="-1" type="button">
+<span class="track-tab-number">02</span><span><strong>Engineering Projects</strong><small>Reserved for original, verified engineering builds</small></span><span aria-hidden="true" class="track-tab-arrow">↗</span>
+</button>
+</div>
+<div aria-labelledby="tab-learning" class="project-track-panel" id="panel-learning" role="tabpanel">
+<div class="learning-intro">
+<div><p class="learning-eyebrow">Eight guided C++ lessons are documented as one learning journey, followed by an integrated prototype combining inputs, logic and LED output. Three earlier experiments remain available below with their original photos, videos and technical notes.</p>
+<h3>Learning the language. <em>Applying it in hardware.</em></h3>
+<p>These are the beginner exercises through which I learned to connect components, program a KEYESTUDIO R3 (Arduino Uno-compatible), and investigate wiring or programming problems. They are learning logs—not claims of major engineering inventions.</p></div>
+<div class="learning-intro-stat"><strong id="count-learning">08</strong><span>Arduino C++ lessons<br/>worked through</span></div>
+</div>
+
+<div class="learning-stage-label"><span>01 / TWO MAIN LEARNING MILESTONES</span><span>CODE NOTES · REAL PROJECT MEDIA</span></div>
+<div class="learning-featured-grid" id="learning-featured-grid">
+<article class="learning-feature-card course-feature">
+<div aria-hidden="true" class="course-code-art"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span><pre><span class="code-muted">// My Arduino C++ journey</span>
+<span class="code-type">int</span> blinkTime = 500;
+<span class="code-key">if</span> (buttonPressed) {
+  blinkLED(3, blinkTime);
+}</pre><small>8 GUIDED LESSONS • NOV–DEC 2026</small></div>
+<div class="feature-copy"><p class="learning-eyebrow">LEARNING THE LANGUAGE</p><h3>Learning Arduino C++</h3><p>My eight-lesson journey through syntax, variables, operators, conditions, loops, reusable functions, arrays and combining sensors with output. Includes mistakes I corrected and what I still need to practise.</p><div class="tag-row"><span>8 lessons</span><span>C++ fundamentals</span><span>Personal progress</span></div><a class="button button-primary" href="learning-cpp.html">Explore my coding journey <span>→</span></a></div>
+</article>
+<div class="featured-project-holder" id="learning-featured-project"></div>
+</div>
+<div class="archive-heading"><span>02 / SUPPORTING PRACTICE</span><h3>Earlier hands-on experiments</h3><p>Preserved as individual learning logs, not presented as separate major engineering inventions.</p></div><details class="learning-archive-details" id="earlier-experiments"><summary><span>EARLIER PRACTICE / 3 EXPERIMENTS</span><strong>View the original LED, button and PWM learning logs</strong><span class="archive-toggle">Expand archive ↓</span></summary><div aria-live="polite" class="project-grid learning-project-grid" id="learning-archive-grid"></div></details>
+<div class="learning-followup"><div aria-hidden="true" class="learning-followup-icon">↗</div><div><strong>Next technical milestone</strong><p>Test and record actual button response and potentiometer ADC values, then rewrite the integrated system with millis() for non-blocking input handling.</p></div><span class="learning-followup-state">NEXT ITERATION</span></div>
+</div>
+<div aria-labelledby="tab-engineering" class="project-track-panel" hidden="" id="panel-engineering" role="tabpanel">
+<div class="learning-intro upcoming-intro"><div><p class="learning-eyebrow">ENGINEERING CASE STUDIES / UPCOMING</p><h3>Evidence before <em>claims.</em></h3><p>This collection is intentionally empty. I will add substantial mechanical, robotics, automation and mechatronics projects when I have personally designed or built them and can demonstrate their operation or calculations.</p></div><div class="learning-intro-stat"><strong id="count-all">00</strong><span>verified major<br/>projects published</span></div></div>
+<div class="project-toolbar" hidden="" id="engineering-toolbar">
+<div aria-label="Filter engineering projects by category" class="filter-group" role="group">
+<button aria-pressed="true" class="filter-chip active" data-filter="all" type="button">All work</button>
+<button aria-pressed="false" class="filter-chip" data-filter="mechanical" type="button">Mechanical</button>
+<button aria-pressed="false" class="filter-chip" data-filter="electronics" type="button">Electronics</button>
+<button aria-pressed="false" class="filter-chip" data-filter="mechatronics" type="button">Mechatronics</button>
+<button aria-pressed="false" class="filter-chip" data-filter="analysis" type="button">Analysis</button>
+</div>
+<label class="search-box"><span class="sr-only">Search engineering projects</span><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.3 4.3"></path></svg><input autocomplete="off" id="project-search" placeholder="Search engineering projects…" type="search"/></label>
+</div>
+<div aria-live="polite" class="project-grid" id="projects-grid"></div>
+<p class="no-results" hidden="" id="no-results">No engineering projects match this search.</p>
+<div class="engineering-empty-state" id="engineering-empty"><span aria-hidden="true" class="engineering-empty-symbol">⌁</span><strong>Original engineering projects will appear here.</strong><p>No sample projects, unverified online projects, or fabricated results. For now, explore the Learning Lab to see the experiments I've actually completed.</p><a class="button button-secondary" href="?tab=learning#projects-page" id="return-to-learning">View Learning Lab <span>→</span></a></div>
+<div class="portfolio-note"><span class="note-symbol">i</span><p><strong>Publication standard:</strong> I only publish a major project here once its objectives, my contribution, design decisions, evidence and limitations can be explained accurately.</p></div>
+</div>
+<div class="projects-bottom-cta"><div><p class="section-kicker">MORE ABOUT THE ENGINEER</p><h2>Engineering is a <span>process.</span></h2><p>See the academic foundations, tools and learning milestones behind these projects.</p></div><a class="button button-primary" href="index.html#education">Explore my journey <span>→</span></a></div>
+</div>
+</section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="index.html#home"><small>ENGINEERING PORTFOLIO</small></a><p>Built with curiosity. Documented with care.</p><div class="footer-links"><a href="cv.html">CV</a><a href="index.html#home">Home</a><a href="https://www.linkedin.com/in/david-amkua-b36a75351/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div><span class="footer-year">© <span id="year">2026</span> Amkua David M</span></div></footer>
+</body>
+</html>

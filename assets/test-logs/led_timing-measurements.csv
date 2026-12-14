@@ -1,0 +1,6 @@
+Test,Expected / theory,Observed (from project record),Your new numerical reading,Date,Instrument / notes
+One slow blink,1 s ON / 1 s OFF,Observed running; no instrument timing log,,,
+Three short flashes,3 × (0.2 s ON / 0.2 s OFF),Observed running; no instrument timing log,,,
+Final hold / pause,2 s ON / 3 s OFF,Observed running; no instrument timing log,,,
+D8 output voltage,about 0 V LOW / 5 V HIGH,Not recorded,,,
+Resistor current (illustrative),about 13.6 mA for a 2 V red LED and 220 Ω,Not recorded,,,

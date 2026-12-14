@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 425" role="img" aria-label="Reference schematic for a beginner Arduino circuit">
+ <rect width="960" height="425" rx="22" fill="#f7fbfa"/>
+ <defs><style>.wire{fill:none;stroke:#15616d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#45636c;stroke-width:2}.label{font:600 23px 'DejaVu Sans',sans-serif;fill:#193744}.small{font:16px 'DejaVu Sans',sans-serif;fill:#557178}.accent{fill:#087b83}.box{fill:#ecf5f3;stroke:#2c7d83;stroke-width:2}</style></defs>
+ <text x="40" y="43" class="label">REFERENCE SCHEMATIC</text><text x="40" y="72" class="small">Conceptual electrical connections — follow pin labels on the real board.</text>
+ 
+ <rect x="46" y="116" width="174" height="218" rx="17" class="box"/><text x="133" y="157" text-anchor="middle" class="label">Uno R3</text>
+ <text x="170" y="217" text-anchor="end" class="small">D2</text><text x="170" y="276" text-anchor="end" class="small">D8</text>
+ <path d="M220 208H370" class="wire"/><circle cx="370" cy="208" r="8" fill="white" stroke="#15616d" stroke-width="3"/><circle cx="465" cy="208" r="8" fill="white" stroke="#15616d" stroke-width="3"/>
+ <path d="M370 195L457 166" class="wire"/><path d="M465 208H730V240" class="wire"/><text x="420" y="138" text-anchor="middle" class="label">Button</text>
+ <text x="420" y="255" text-anchor="middle" class="small">Normally open</text>
+ <path d="M220 270H322" class="wire"/><path d="M322 270l13 -17 22 34 22 -34 22 34 13 -17" class="wire"/><text x="369" y="320" text-anchor="middle" class="small">220 Ω</text><path d="M414 270H493" class="wire"/>
+ <path d="M493 239V301L541 270Z" fill="#ffb8ac" stroke="#d34343" stroke-width="4"/><path d="M545 236V304" stroke="#d34343" stroke-width="5"/><path d="M545 270H730" class="wire"/><text x="520" y="340" text-anchor="middle" class="label">LED</text>
+ <path d="M730 240V350 M700 350H760 M706 361H754 M716 372H744" class="thin"/>
+ <text x="780" y="357" class="label">GND</text>
+ <text x="46" y="400" class="small">D2 uses Arduino's internal pull-up: released = HIGH, pressed = LOW.</text>
+</svg>

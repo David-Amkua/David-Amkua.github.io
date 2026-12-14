@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#142631"><meta name="description" content="My eight-lesson Arduino C++ learning record: syntax, data types, decisions, loops, functions, arrays and an integrated hardware prototype."><title>Learning Arduino C++ — Amkua David M</title>
+<link rel="canonical" href="https://david-amkua.github.io/learning-cpp.html"/>
+<meta property="og:url" content="https://david-amkua.github.io/learning-cpp.html"/><meta property="og:type" content="article"><meta property="og:title" content="Learning Arduino C++ | Amkua David M"><meta property="og:description" content="Eight guided Arduino programming lessons documented as one honest learning journey."><meta property="og:image" content="https://david-amkua.github.io/assets/images/social-preview.jpg"><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/learning.css"><script defer src="assets/js/site.js"></script></head>
+<body class="course-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header" id="top">
+<div class="container nav-wrap">
+<a aria-label="Amkua David M, home" class="brand" href="index.html#home">
+<span class="brand-copy"><strong>AMKUA DAVID M</strong><small>ENGINEERING PORTFOLIO</small></span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation" class="nav-toggle" type="button"><span></span><span></span></button>
+<nav aria-label="Main navigation" class="primary-nav" id="primary-nav">
+<a class="nav-link" href="index.html#home">Home</a>
+<a aria-current="page" class="nav-link active" href="projects.html">Projects</a>
+<a class="nav-link" href="index.html#education">Education</a>
+<a class="nav-link" href="index.html#skills">Skills</a>
+<a class="nav-link" href="index.html#journey">Journey</a>
+<a class="nav-link" href="index.html#about">About</a>
+<a class="nav-cta" href="cv.html">CV <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="course-hero"><div class="container"><p class="section-kicker section-kicker-light">LEARNING LAB / CODE FOUNDATIONS</p><h1>Learning the <em>language.</em></h1><p class="course-hero-lead">My Arduino C++ journey — from one blinking LED to combining digital input, analogue input and an output in a physical prototype.</p><div class="course-hero-stats"><span><strong>08</strong> guided lessons</span><span><strong>03</strong> earlier hands-on experiments</span><span><strong>01</strong> integrated prototype</span></div><a class="button button-primary" href="project.html?id=arduino-integrated-input-system">See the final integrated build <span>→</span></a></div></section>
+<section class="course-body-section"><div class="container course-layout"><article class="course-main">
+<div class="course-block"><p class="section-kicker">WHY I STARTED</p><h2>From following code to understanding it.</h2><p>I began by controlling an LED on a KEYESTUDIO Uno-compatible board using the Arduino IDE on Linux Mint. Rather than jumping straight to complex robotics, I worked through the language one topic at a time and wrote small programs to test what each concept meant.</p><p>This record documents guided exercises and my own attempts. It is not a claim that I have mastered professional C++, released a robotics product, or independently developed all the lesson material.</p></div>
+<div class="course-block"><p class="section-kicker">THE LEARNING LOG</p><h2>Eight lessons, one foundation.</h2><div class="course-lesson-list"><article class="course-lesson" id="lesson-01"><div class="lesson-index">01</div><div><small>LESSON 01</small><h3>Syntax &amp; LED output</h3><code>setup(), loop(), pinMode(), digitalWrite(), delay()</code><p>Learned the structure of an Arduino sketch and how the board executes statements. Corrected OUTPUT spelling and the difference between D8 and LED_BUILTIN.</p></div></article>
+<article class="course-lesson" id="lesson-02"><div class="lesson-index">02</div><div><small>LESSON 02</small><h3>Variables &amp; data types</h3><code>int, float, bool, char, const</code><p>Wrote an LED program using ledPin, onTime and offTime independently, and received full marks for that exercise.</p></div></article>
+<article class="course-lesson" id="lesson-03"><div class="lesson-index">03</div><div><small>LESSON 03</small><h3>Operators &amp; calculations</h3><code>+=, -=, ++, ==, &gt;, &lt;, &amp;&amp;</code><p>Compared values, changed blink timing mathematically and learned to reduce repeated code. The first attempt specified five durations manually; the revision used a changing variable.</p></div></article>
+<article class="course-lesson" id="lesson-04"><div class="lesson-index">04</div><div><small>LESSON 04</small><h3>Conditional decisions</h3><code>if, else if, else, INPUT_PULLUP</code><p>Built simulated battery-level LED logic; corrected a chained mathematical comparison because C++ requires two conditions combined with &amp;&amp;.</p></div></article>
+<article class="course-lesson" id="lesson-05"><div class="lesson-index">05</div><div><small>LESSON 05</small><h3>Repetition with loops</h3><code>for, while, do while</code><p>Created a sequence of three fast flashes and two slow flashes using two for loops. This code met the timing and repetition requirements.</p></div></article>
+<article class="course-lesson" id="lesson-06"><div class="lesson-index">06</div><div><small>LESSON 06</small><h3>Reusable functions</h3><code>void, parameters, arguments, return</code><p>Defined a blinkLED(times, duration) function. Learned that a pauseSignal function should leave the LED OFF and must actually be called.</p></div></article>
+<article class="course-lesson" id="lesson-07"><div class="lesson-index">07</div><div><small>LESSON 07</small><h3>Arrays &amp; indexed values</h3><code>int values[], array[i], for</code><p>Practised stepping through arrays of blink durations. A later screenshot showed the array/function exercise compiled in Arduino IDE; hardware behaviour still required separate testing.</p></div></article>
+<article class="course-lesson" id="lesson-08"><div class="lesson-index">08</div><div><small>LESSON 08</small><h3>Combining hardware inputs</h3><code>digitalRead(), analogRead(), map()</code><p>Combined the guided lessons into a physical assembly with LED, button, potentiometer and KEYESTUDIO board. Original photos and video document the setup; specific response measurements remain to be recorded.</p></div></article></div></div>
+<div class="course-block"><p class="section-kicker">ONE EXAMPLE OF PROGRESS</p><h2>Replacing repetition with a function.</h2><p>My earlier LED programs repeated HIGH, delay, LOW and delay instructions. Later I was able to package that behaviour inside a reusable C++ function:</p><pre class="course-source"><code>void blinkLED(int times, int duration) {
+  for (int i = 0; i &lt; times; i++) {
+    digitalWrite(8, HIGH);
+    delay(duration);
+    digitalWrite(8, LOW);
+    delay(duration);
+  }
+}
+
+// Instead of writing several blinks:
+blinkLED(3, 200);
+blinkLED(2, 1000);</code></pre><p>This is a representative example from my lessons, not a preserved copy of the exact file used in the final video.</p></div>
+<div class="course-block"><p class="section-kicker">WHAT I'M STILL PRACTISING</p><h2>Progress, not mastery.</h2><ul class="course-next"><li>Writing and debugging whole programs without needing a completed example.</li><li>Checking array bounds and separating compile-time correctness from physical circuit behaviour.</li><li>Recording real sensor readings and testing boundary conditions methodically.</li><li>Using <code>millis()</code> instead of blocking <code>delay()</code> for responsive control systems.</li></ul></div>
+<div class="course-next-project"><p class="section-kicker">APPLIED LEARNING</p><h2>Button + potentiometer + LED</h2><p>The next step after the language lessons was combining multiple hardware concepts in one physical build. I photographed and filmed the prototype; the case study presents the evidence and the reference implementation separately.</p><a class="button button-primary" href="project.html?id=arduino-integrated-input-system">View the prototype, video and technical notes <span>→</span></a></div>
+</article><aside class="course-sidebar"><div class="course-sidebar-inner"><small>LEARNING SNAPSHOT</small><h3>Arduino C++ fundamentals</h3><p>November–December 2026</p><div class="course-skill-list"><span>Syntax &amp; control flow</span><span>Variables &amp; operators</span><span>Conditions</span><span>Loops</span><span>Functions</span><span>Arrays</span><span>Digital &amp; analogue input</span></div><p class="course-sidebar-note">These are topics I have practised, not a professional software certification.</p><a href="projects.html?tab=learning#earlier-experiments">Browse earlier experiment records →</a></div></aside></div></section>
+</main><footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="index.html#home"><small>ENGINEERING PORTFOLIO</small></a><p>Built with curiosity. Documented with care.</p><div class="footer-links"><a href="cv.html">CV</a><a href="index.html#home">Home</a><a href="https://www.linkedin.com/in/david-amkua-b36a75351/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div><span class="footer-year">© <span id="year">2026</span> Amkua David M</span></div></footer></body></html>

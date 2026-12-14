@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 620" fill="none">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#8AA9B9" stroke-opacity=".13" stroke-width="1"/></pattern>
+    <linearGradient id="glow" x1="160" y1="110" x2="580" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#44D3C5" stop-opacity=".18"/><stop offset="1" stop-color="#5C8FF7" stop-opacity=".02"/></linearGradient>
+  </defs>
+  <rect width="740" height="620" rx="26" fill="#142631"/><rect width="740" height="620" rx="26" fill="url(#grid)"/><rect width="740" height="620" rx="26" fill="url(#glow)"/>
+  <g stroke="#A2C4D1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".72">
+    <path d="M88 462H652M112 486H618" stroke-dasharray="5 8"/><path d="M130 90V520M610 74V520" stroke-dasharray="4 8"/>
+    <path d="M180 188L352 102L516 188L346 278Z"/><path d="M180 188V372L346 466V278M516 188V368L346 466"/><path d="M352 102V286" stroke-dasharray="5 5"/>
+    <path d="M180 372L346 278L516 368M346 278V466" stroke="#53D9CA" stroke-width="2.2"/>
+    <circle cx="180" cy="188" r="6" fill="#53D9CA" stroke="none"/><circle cx="352" cy="102" r="6" fill="#53D9CA" stroke="none"/><circle cx="516" cy="188" r="6" fill="#53D9CA" stroke="none"/><circle cx="346" cy="278" r="6" fill="#53D9CA" stroke="none"/><circle cx="346" cy="466" r="6" fill="#53D9CA" stroke="none"/>
+    <path d="M180 154V124H145M352 74V48H382M516 154V128H552M548 368H580V396M346 494V525H375" stroke-dasharray="4 5"/>
+    <path d="M180 394H130M346 486H396M536 188H583"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#BED5DF">
+    <text x="98" y="111">ASSEMBLY / 01</text><text x="390" y="51">DATUM A</text><text x="557" y="117">+X</text><text x="585" y="400">LOAD</text><text x="400" y="529">SECTION B—B</text>
+    <text x="110" y="420">L1</text><text x="390" y="310">JOINT C</text><text x="548" y="212">N2</text>
+  </g>
+  <g transform="translate(486 420)"><rect width="178" height="120" rx="12" fill="#1B3441" stroke="#3F6373"/><text x="16" y="25" font-family="ui-monospace, monospace" font-size="10" fill="#76DCCF" letter-spacing="1.5">DESIGN NOTES</text><path d="M16 39H161" stroke="#3F6373"/><text x="16" y="58" font-family="ui-monospace, monospace" font-size="10" fill="#C6D9E1">Material: TBD</text><text x="16" y="76" font-family="ui-monospace, monospace" font-size="10" fill="#C6D9E1">Load case: TBD</text><text x="16" y="94" font-family="ui-monospace, monospace" font-size="10" fill="#C6D9E1">Rev: 01 / CONCEPT</text></g>
+  <circle cx="90" cy="550" r="26" fill="#24444F" stroke="#53D9CA" stroke-opacity=".45"/><path d="M78 550H102M90 538V562" stroke="#53D9CA" stroke-width="1.6"/><text x="130" y="554" font-family="ui-monospace, monospace" font-size="10" fill="#B3C9D3" letter-spacing="1">THINK · TEST · ITERATE</text>
+</svg>

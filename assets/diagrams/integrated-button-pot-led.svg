@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" role="img" aria-labelledby="title desc">
+<title id="title">Arduino integrated LED, button and potentiometer reference wiring</title>
+<desc id="desc">Digital pin D8 connects through a 220 to 330 ohm series resistor and LED to ground. Pin D2 connects through a normally open push button to ground and uses INPUT_PULLUP. Potentiometer wiper connects to A0; its end terminals connect to 5 volts and ground.</desc>
+<rect width="960" height="478" fill="#f5faf9"/>
+<rect x="24" y="32" width="232" height="407" rx="19" fill="#143744" stroke="#2b9e96" stroke-width="3"/>
+<text x="140" y="71" font-size="22" font-weight="bold" text-anchor="middle" fill="#fff" font-family="Arial">ARDUINO UNO</text>
+<text x="140" y="93" font-size="12" text-anchor="middle" fill="#bbdedc" font-family="Arial">Reference I/O connections</text>
+<g font-family="Arial" font-size="17" fill="#fff"><text x="51" y="146">D8</text><text x="51" y="230">D2</text><text x="51" y="315">A0</text><text x="51" y="367">5V</text><text x="51" y="410">GND</text></g>
+<g fill="#69dfc6"><circle cx="226" cy="139" r="6"/><circle cx="226" cy="223" r="6"/><circle cx="226" cy="308" r="6"/><circle cx="226" cy="360" r="6"/><circle cx="226" cy="403" r="6"/></g>
+<g font-family="Arial" fill="#1c464e"><text x="291" y="113" font-size="17" font-weight="bold">LED OUTPUT</text><text x="291" y="204" font-size="17" font-weight="bold">BUTTON INPUT</text><text x="291" y="290" font-size="17" font-weight="bold">POTENTIOMETER / ANALOGUE INPUT</text></g>
+<!-- D8 to series resistor to LED and GND -->
+<path d="M226 139 H358" fill="none" stroke="#147e7b" stroke-width="4"/>
+<rect x="358" y="126" width="91" height="26" rx="4" fill="white" stroke="#147e7b" stroke-width="3"/>
+<text x="403" y="121" font-size="12" fill="#1a5357" text-anchor="middle" font-family="Arial">220–330 Ω</text>
+<path d="M449 139 H540" fill="none" stroke="#147e7b" stroke-width="4"/>
+<path d="M540 120 L540 158 L583 139 Z" fill="#f3c961" stroke="#1c5055" stroke-width="3"/>
+<path d="M584 117 V161" stroke="#1c5055" stroke-width="3"/>
+<path d="M584 139 H695" stroke="#147e7b" stroke-width="4"/>
+<text x="568" y="105" font-size="13" fill="#1a5357" text-anchor="middle" font-family="Arial">LED</text>
+<text x="710" y="144" font-size="16" fill="#1a5357" font-family="Arial">→ GND</text>
+<!-- Digital button input -->
+<path d="M226 223 H396" fill="none" stroke="#147e7b" stroke-width="4"/>
+<circle cx="400" cy="223" r="5" fill="#1b5257"/><circle cx="488" cy="223" r="5" fill="#1b5257"/>
+<path d="M404 204 L482 216" stroke="#1b5257" stroke-width="4"/>
+<path d="M493 223 H695" stroke="#147e7b" stroke-width="4"/>
+<text x="445" y="248" font-size="12" fill="#1a5357" text-anchor="middle" font-family="Arial">Normally open</text>
+<text x="710" y="228" font-size="16" fill="#1a5357" font-family="Arial">→ GND</text>
+<text x="796" y="228" font-size="12" fill="#496a6e" font-family="Arial">INPUT_PULLUP</text>
+<!-- A0 wiper connection -->
+<path d="M226 308 H600 V338" stroke="#147e7b" stroke-width="4" fill="none"/>
+<polygon points="591,339 609,339 600,353" fill="#147e7b"/>
+<rect x="510" y="355" width="180" height="23" rx="9" fill="white" stroke="#25696a" stroke-width="3"/>
+<path d="M510 367 H430" stroke="#ce8435" stroke-width="4"/>
+<path d="M226 360 H390 V367 H430" stroke="#ce8435" stroke-width="4" fill="none"/>
+<path d="M690 367 H750 V403 H226" stroke="#627c90" stroke-width="4" fill="none"/>
+<text x="600" y="392" font-size="12" fill="#1a5357" text-anchor="middle" font-family="Arial">Wiper (centre leg) → A0</text>
+<text x="478" y="351" font-size="12" fill="#9c631f" font-family="Arial">5V</text>
+<text x="749" y="351" font-size="12" fill="#486179" font-family="Arial">GND</text>
+<rect x="288" y="425" width="645" height="35" rx="8" fill="#e0f1ec"/>
+<text x="611" y="439" font-size="12" fill="#426e6c" text-anchor="middle" font-family="Arial">REFERENCE CIRCUIT — not a traced diagram of the uploaded photos</text>
+<text x="611" y="453" font-size="11" fill="#426e6c" text-anchor="middle" font-family="Arial">Disconnect USB power before rewiring. Include an LED series resistor.</text>
+</svg>

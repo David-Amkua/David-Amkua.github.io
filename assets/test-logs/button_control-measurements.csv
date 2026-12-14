@@ -1,0 +1,5 @@
+Test,Expected / theory,Observed (from project record),Your new numerical reading,Date,Instrument / notes
+Button released,D2 HIGH; LED OFF,LED turned OFF after wiring fix,,,
+Button pressed,D2 LOW; LED ON,LED responded correctly after wiring fix,,,
+Reversed behaviour,Press = OFF; release = ON,Completed and confirmed,,,
+Pin D2 voltage,HIGH near 5 V; LOW near 0 V,Not measured,,,

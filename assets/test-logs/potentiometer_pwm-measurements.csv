@@ -1,0 +1,5 @@
+Test,Expected / theory,Observed (from project record),Your new numerical reading,Date,Instrument / notes
+Knob at minimum,ADC near 0; PWM near 0,LED dimmed / changed brightness,,,
+Knob near midpoint,ADC near 512; PWM near 128,No numerical measurements recorded,,,
+Knob at maximum,ADC near 1023; PWM near 255,LED brightened / changed brightness,,,
+Actual A0 voltage,0–5 V input range; about 2.5 V at midpoint,Not recorded,,,
